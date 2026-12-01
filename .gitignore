@@ -1,0 +1,7 @@
+bin/
+obj/
+build_dev/
+build_release/
+release/
+save_backup_*/
+*.png
